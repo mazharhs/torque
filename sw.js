@@ -1,0 +1,12 @@
+/* Keeps Torque on the phone. Change V whenever any file changes, so phones fetch the new version. */
+const V='torque-4.2-1',NET='torque-net';
+const FILES=["./", "anton.woff", "app.js", "art.js", "brands.js", "brands2.js", "brands3.js", "countries.js", "countries2.js", "countries3.js", "drift.js", "flags.webp", "geo.js", "globe.js", "icon-180.png", "icon-192.png", "icon-512.png", "icon-mask.png", "icons.js", "know.js", "manifest.webmanifest", "more.js", "p/0.webp", "p/1.webp", "p/10.webp", "p/11.webp", "p/12.webp", "p/13.webp", "p/14.webp", "p/15.webp", "p/16.webp", "p/17.webp", "p/18.webp", "p/19.webp", "p/2.webp", "p/3.webp", "p/4.webp", "p/5.webp", "p/6.webp", "p/7.webp", "p/8.webp", "p/9.webp", "p/chap.webp", "poppins-bold.woff", "poppins-light.woff", "poppins-medium.woff", "poppins-regular.woff", "pwa.js", "scenes.js", "studio.js", "t/cloud.jpg", "t/coast.png", "t/height.jpg", "t/land.jpg", "t/night.jpg", "vehicles.js", "vehicles2.js", "vehicles3.js", "vortex-loop.webp", "vortex.webp", "world.js"];
+const MAPS=["https://cdn.jsdelivr.net/npm/@iconify-json/flag@1.2.19/icons.json/+esm", "https://cdn.jsdelivr.net/npm/world-atlas@2.0.2/countries-110m.json/+esm", "https://cdn.jsdelivr.net/npm/world-atlas@2.0.2/countries-50m.json/+esm"];
+self.addEventListener('install',e=>e.waitUntil(caches.open(V).then(async c=>{for(let i=0;i<FILES.length;i+=8)await c.addAll(FILES.slice(i,i+8).map(f=>new Request(f,{cache:'reload'})));}).then(()=>self.skipWaiting())));
+self.addEventListener('activate',e=>e.waitUntil(caches.keys().then(k=>Promise.all(k.filter(x=>x.startsWith('torque-')&&x!==V&&x!==NET).map(x=>caches.delete(x)))).then(()=>self.clients.claim())));
+self.addEventListener('fetch',e=>{const r=e.request,u=new URL(r.url);if(r.method!=='GET')return;
+ if(r.mode==='navigate'){e.respondWith(fetch(r).then(x=>x.ok?x:caches.match('./').then(c=>c||x)).catch(()=>caches.match('./')));return;}
+ if(u.origin===location.origin){e.respondWith(caches.match(r,{ignoreSearch:true}).then(c=>c||fetch(r)));return;}
+ if(/(^|\.)(jsdelivr\.net|googleapis\.com|gstatic\.com)$/.test(u.hostname))e.respondWith(caches.open(NET).then(c=>c.match(r.url).then(h=>h||fetch(r).then(x=>{if(x.ok||x.type==='opaque')c.put(r.url,x.clone());return x;}))));});
+/* country borders and flags, so the globe opens without internet */
+self.addEventListener('message',e=>{if(e.data!=='maps')return;e.waitUntil(caches.open(NET).then(async c=>{for(const q of MAPS){if(await c.match(q))continue;try{const x=await fetch(q,{mode:'cors'});if(!x.ok)return;await c.put(q,x);}catch(x){return;}}}));});

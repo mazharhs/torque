@@ -18,7 +18,7 @@ const GRP=[
 ['bmwg','BMW Group','DE',2.46,133.5,7.3,'bmw mini rolls'],
 ['mbg','Mercedes-Benz Group','DE',null,132.2,5.1,'mercedes'],
 ['tesla','Tesla','US',1.64,88.7,3.5,'tesla'],
-['tatag','Tata Motors','IN',null,33.8,null,'tata landrover jaguar'],
+['tatag','Tata Motors cars','IN',null,33.8,null,'tata landrover jaguar'],
 ['mahindra','Mahindra','IN',null,19.9,1.7,'mahindra'],
 ['ferrari','Ferrari','IT',null,7.1,1.6,'ferrari']];
 /* id|name|country|year|town|what it is|steps|where it is going|Wikipedia */
@@ -113,7 +113,7 @@ leapmotor|Leapmotor|CN|2015|Hangzhou|Low-price electric cars, sold abroad by Ste
 hongqi|Hongqi|CN|1958|Changchun|Red Flag, the limousine of China's leaders.|1958:Founded by FAW;2018:Reborn for the public|Exports to Europe and the Gulf.|Hongqi (marque)
 sinotruk|Sinotruk|CN|1960|Jinan|The biggest maker of heavy trucks by its own count.|1960:First Chinese heavy truck;2009:MAN buys a quarter|Africa, Southeast Asia, and battery trucks at home.|Sinotruk Group
 yutong|Yutong|CN|1993|Zhengzhou|The world's largest bus maker.|1993:Founded;2012:Largest bus factory;2022:World Cup fleet|Electric buses for Europe and Latin America.|Yutong
-tata|Tata Motors|IN|1945|Mumbai|Locomotives, then trucks with Daimler-Benz, then the first car designed in India, the Indica.|1945:Founded;1998:Indica;2008:Buys Jaguar Land Rover;2025:Splits into cars and trucks|Owns about 40 percent of India's electric car market and is buying Iveco's truck business in Europe.|Tata Motors
+tata|Tata Motors|IN|1945|Mumbai|Locomotives, then trucks with Daimler-Benz, then the first car designed in India, the Indica.|1945:Founded;1998:Indica;2008:Buys Jaguar Land Rover;2025:Splits into cars and trucks;2026:Takes over Iveco|Owns about 40 percent of India's electric car market. Since October 2026 its truck company also owns Iveco of Italy.|Tata Motors
 mahindra|Mahindra|IN|1945|Mumbai|Steel traders who assembled jeeps. The world's biggest tractor maker by number.|1945:Founded;2002:Scorpio;2020:New Thar;2025:BE 6 and XEV 9e|India's number two in SUVs by sales, with electric cars engineered from zero.|Mahindra & Mahindra
 hindustan|Hindustan Motors|IN|1942|Uttarpara|One car for 57 years.|1942:Founded by B. M. Birla;1957:Ambassador;2017:Name sold to Peugeot|The name belongs to Stellantis.|Hindustan Motors
 bajaj|Bajaj|IN|1945|Pune|Scooters under licence, then the Pulsar, then three-wheelers for half of the world.|1945:Founded;1972:Chetak;2001:Pulsar;2025:Takes over KTM|Runs KTM, builds Triumph's 400s and sells a motorcycle that burns CNG.|Bajaj Auto

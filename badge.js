@@ -3,7 +3,7 @@ const BADGE={};`toyota|Three ovals|The two inner ovals are the heart of the cust
 lexus|An L in an oval|The L leans into a curve instead of standing up straight, to suggest movement.|Invented for the brand, to sound like luxury and technology.
 daihatsu|A pointed D|The first letter of the name.|Dai is from Osaka and hatsu is from hatsudoki, the word for engine.
 honda|The letter H|The founder's initial. Motorcycles carry a wing instead, for the freedom of flight.|Soichiro Honda, the founder.
-acura|A caliper|A tool that measures to a hair's breadth, for precision. It also reads as an A.|From acu, Latin for done with precision.
+acura|A caliper|A tool that measures to a hair's breadth, for precision. It reads as an A, and an H for its parent Honda can be found in it too.|From acu, Latin for done with precision.
 nissan|A name across the sun|The ring is the rising sun. The founder believed that a strong will can pierce even the sun.|Short for Nippon Sangyo, Japan Industries.
 infiniti|A road to the horizon|Two lines run to a point that is never reached. Some also see Mount Fuji.|Infinity, spelt with an i.
 mazda|Spread wings|An M opened into wings, for a company that wants to fly towards the future.|Ahura Mazda, a god of wisdom and light, and close to the founder's name, Matsuda.
@@ -61,7 +61,7 @@ landrover|A green oval|A favourite tale says that a sardine tin left its outline
 jaguar|A leaping cat|Grace and power. A new set of signs came with the electric rebirth of 2024.|Picked from a list of animals. The firm dropped its old name, SS Cars, after the war.
 mclaren|The speedmark|The maker links it to the whirl of air behind a racing wing. The first badge was a kiwi, for the founder's New Zealand.|Bruce McLaren.
 aston|Wings|Shaped after an Egyptian scarab beetle, by the racing driver and writer Sammy Davis.|The hill climb at Aston Clinton, and Lionel Martin.
-lotus|Four letters on yellow and green|ACBC is Anthony Colin Bruce Chapman. The yellow is for sunny days, the green for British racing.|Chapman never told. Some say it was a pet name for his wife.
+lotus|Four letters on yellow and green|ACBC is Anthony Colin Bruce Chapman. The yellow is for bright days ahead, the green is British Racing Green.|Chapman never explained it. Many link it to the lotus flower and its meaning in Buddhism.
 aec|A blue triangle|It carried the initials on London's buses. Torque knows no deeper meaning.|Associated Equipment Company.
 volvo|A circle and an arrow|The old sign for iron, for the strength of Swedish steel. It is also the sign of Mars.|Latin for I roll.
 polestar|A star|Two facing chevrons that form the Pole Star.|The star that sailors steer by.
@@ -77,8 +77,8 @@ kgm|||KG is the group that bought SsangYong in 2022. SsangYong means twin dragon
 byd|Three letters|Only the initials.|Build Your Dreams. The words were fitted to the letters later.
 geely|Six gems on a shield|Blue for the sky and dark for the earth.|From jili, lucky.
 chery|An A held by two Cs|C, A, C for Chery Automobile Company. The A also stands for first class.|Close to cheery. The Chinese name means something special and lucky.
-changan|A letter V|For victory and value.|Lasting peace. It was also the old name of Xi'an, capital of many dynasties.
-gwm|A watchtower|A beacon tower of the Great Wall, which also looks like an arrowhead.|The Great Wall of China.
+changan|A letter V|For victory. It is also seen as a pair of wings.|Lasting peace. It was also the old name of Xi'an, capital of many dynasties.
+gwm|A watchtower|A tower on the Great Wall, where weapons were stored and smoke signals were sent.|The Great Wall of China.
 mg|An octagon|Cecil Kimber liked the shape and used it everywhere, down to the dials.|Morris Garages, in Oxford.
 wuling|Five diamonds|They join into a W, like a bird with raised wings.|Wuling means five diamonds.
 nio|Sky and road|The arc on top is the open sky. The shape below is a road that runs to the horizon.|The Chinese name, Weilai, means a blue sky is coming.
@@ -89,8 +89,8 @@ leapmotor|||A leap ahead. The Chinese name, Lingpao, contains the word for runni
 hongqi|A red flag|The flag of the revolution. It stands on the bonnet of the state limousines.|Red Flag.
 sinotruk|||Sino means Chinese.
 yutong|||The Chinese name joins the words for universe and for passing through.
-tata|A T in an oval|The group describes it as a fountain of knowledge, and as a tree of trust that people can shelter under.|Jamsetji Tata, who founded the group in 1868.
-mahindra|Twin peaks|Two Ms like mountains, on its SUVs since 2021. They stand for the freedom to go anywhere.|The brothers J. C. and K. C. Mahindra.
+tata|A T in an oval|It stands for fluidity. The group also describes it as a fountain of knowledge, and as a tree of trust that people can shelter under.|Jamsetji Tata, who founded the group in 1868.
+mahindra|Twin peaks|Two peaks that form an M, on its SUVs since 2021. They stand for the road ahead and the freedom to go anywhere.|The brothers J. C. and K. C. Mahindra.
 hindustan|||The land of India.
 bajaj|A flying B|The first letter, drawn as if it moves.|Jamnalal Bajaj, founder of the group.
 hero|An H in red and black|Red for energy and black for solidity, drawn when Hero and Honda parted in 2011.|The bicycle brand of the Munjal brothers.
@@ -99,7 +99,7 @@ royalenfield|A name, once with a cannon|Its first owners also made rifle parts. 
 ather||Torque knows no published meaning.|Close to aether, once thought to fill all space.
 ola|||Close to hola, hello in Spanish. The taxi app had it first.
 ashok|||Ashok was the founder's son. Leyland was the British partner.
-kamaz|A running horse|An argamak, a fast horse of the steppe, with its mane in the wind.|Kama Automobile Works, on the river Kama.
+kamaz|A running horse|An argamak, a horse of the steppe known for speed and endurance.|Kama Automobile Works, on the river Kama.
 lada|A sailing boat|The boats that carried goods on the Volga, past the factory's hills.|An old word for a boat, and for someone dear.
 perodua|A P and a 2|Both can be read in one sign.|Malay for second car company.
 proton|A tiger|The Malayan tiger, the country's national animal. The first badge had the crescent and star of the flag.|Malay for national car company.
@@ -126,7 +126,7 @@ tvr|||Taken from the letters of the founder's first name, TreVoR Wilkinson.
 noble|||Lee Noble, the founder.
 ginetta||Torque knows no published meaning.|A name chosen by the four Walklett brothers.
 bac|||Briggs Automotive Company, after two brothers.
-levc|A winged horse|Pegasus, who carries people without a sound.|London Electric Vehicle Company.
+levc|A winged horse|The horse is the one that pulled London's first cabs. The wings come from Pegasus.|London Electric Vehicle Company.
 triumph|||Chosen in 1886 because it could be understood in many European languages.
 alexanderdennis|||Walter Alexander of Scotland and the Dennis brothers of Guildford.
 pagani|||Horacio Pagani.
@@ -157,7 +157,7 @@ gaz|A deer|From the arms of Nizhny Novgorod, its home city.|Gorky Automobile Wor
 uaz|A bird in a ring|Workers have long called it the seagull or the swallow.|Ulyanovsk Automobile Works.
 aurus|||Aurum, Latin for gold, joined with Russia.
 moskvich|The letter M|Older badges hid a battlement of the Kremlin wall in it.|A man from Moscow.
-zaz|||Zaporizhzhia Automobile Works. An early badge showed the city's great dam.
+zaz|||Zaporizhzhia Automobile Works.
 maz|A bison|The European bison, the animal of Belarus.|Minsk Automobile Works.
 belaz|||Belarusian Automobile Works.
 belgee|||Belarus and Geely.
@@ -205,7 +205,7 @@ deepal|||The Chinese name means deep blue.
 aion|||Greek for an age without end.
 gacmotor|The letter G|G for Guangzhou.|Trumpchi comes from chuanqi, legend.
 arcfox|||From arctic fox. BAIC is Beijing Automotive.
-voyah|Two swallows, and wings|Dongfeng's swallows bring the spring. Voyah's wings belong to the Peng, a giant bird of legend.|Dongfeng means east wind. Voyah suggests a voyage.
+voyah|Swallows, and a giant bird|Dongfeng's swallows bring the spring. Voyah's sign comes from the legend of a fish that turns into the giant bird Peng.|Dongfeng means east wind. Voyah suggests a voyage.
 faw|An eagle with a 1|The number one spreads into wings that also form the character for car.|First Automobile Works.
 jac|||Jianghuai: the land between the Yangtze and the Huai river.
 haval|||From have all, to have it all.
@@ -275,6 +275,5 @@ think|||An invitation.
 holland|||For the Dutch partner.
 snvi|||National Industrial Vehicle Company, in French.`.split('\n').forEach(l=>{const[i,s,m,n]=l.split('|');BADGE[i]=[s,/^Torque knows no pub|^The name does|^No separate/.test(m)&&!s?'':m,n];});
 
-/* Torque's own medallions: one picture for the meaning of each badge or name. They are not the makers' logos */
-const COIN={W:12,H:14,n:{"toyota":0,"lexus":1,"daihatsu":2,"honda":3,"acura":4,"nissan":5,"infiniti":6,"mazda":7,"subaru":8,"mitsubishi":9,"suzuki":10,"isuzu":11,"hino":12,"yamaha":13,"kawasaki":14,"vw":15,"audi":16,"porsche":17,"skoda":18,"seat":19,"bentley":20,"bmw":21,"mini":3,"rolls":22,"mercedes":23,"opel":24,"man":25,"trabant":26,"ford":27,"lincoln":28,"chevrolet":29,"gmc":30,"cadillac":31,"buick":32,"jeep":33,"ram":34,"dodge":35,"tesla":36,"rivian":37,"lucid":38,"zoox":39,"freightliner":40,"bluebird":41,"harley":32,"livewire":42,"fiat":43,"alfa":44,"maserati":45,"ferrari":17,"lamborghini":46,"ducati":6,"piaggio":47,"peugeot":25,"citroen":2,"renault":48,"dacia":49,"alpine":21,"bugatti":50,"landrover":51,"jaguar":52,"mclaren":53,"aston":54,"lotus":55,"aec":56,"volvo":57,"polestar":58,"volvotrucks":57,"scania":59,"koenigsegg":60,"rimac":61,"ktm":12,"hyundai":62,"kia":5,"genesis":63,"kgm":64,"byd":65,"geely":66,"chery":67,"changan":7,"gwm":68,"mg":69,"wuling":59,"nio":70,"xpeng":71,"liauto":72,"xiaomi":73,"leapmotor":74,"hongqi":75,"sinotruk":30,"yutong":8,"tata":76,"mahindra":77,"hindustan":78,"bajaj":3,"hero":79,"tvs":17,"royalenfield":80,"ather":8,"ola":81,"ashok":62,"kamaz":17,"lada":82,"perodua":83,"proton":84,"vinfast":3,"togg":85,"iran":86,"innoson":87,"holden":25,"smart":88,"alpina":89,"ruf":90,"apollo":91,"bmwmoto":21,"fuso":92,"udtrucks":93,"mitsuoka":94,"aspark":95,"morgan":96,"caterham":87,"ariel":22,"ineos":97,"gma":98,"tvr":99,"noble":31,"ginetta":48,"bac":48,"levc":100,"triumph":19,"alexanderdennis":56,"pagani":101,"lancia":75,"abarth":102,"iveco":49,"pininfarina":103,"dr":87,"aprilia":104,"motoguzzi":59,"mvagusta":105,"dsauto":106,"ligier":107,"aixam":108,"renaulttrucks":48,"daf":109,"donkervoort":35,"spyker":96,"saab":110,"husqvarna":72,"zenvo":111,"sisu":112,"tatra":21,"jawa":62,"solaris":113,"fso":114,"gaz":115,"uaz":41,"aurus":116,"moskvich":60,"zaz":14,"maz":117,"belaz":118,"belgee":62,"zastava":75,"ikarus":3,"arom":21,"karsan":114,"bmc":114,"fordotosan":27,"chrysler":119,"hennessey":120,"ssc":121,"karma":122,"czinger":123,"fisker":5,"polaris":58,"mack":124,"peterbilt":125,"kenworth":62,"international":126,"westernstar":120,"indianmoto":79,"zero":127,"slate":128,"scout":71,"shelby":44,"faraday":129,"pontiac":18,"plymouth":130,"hummer":33,"duesenberg":59,"newflyer":131,"brp":132,"marcopolo":133,"troller":134,"vuhl":20,"daewoo":135,"lynkco":49,"zeekr":136,"denza":137,"fangchengbao":52,"aito":138,"avatr":139,"deepal":14,"aion":140,"gacmotor":141,"arcfox":142,"voyah":41,"faw":67,"jac":143,"haval":144,"tank":33,"omoda":145,"exeed":146,"jetour":110,"luxeed":147,"roewe":25,"maxus":137,"foton":73,"shacman":30,"kinglong":148,"yadea":149,"niu":150,"cfmoto":127,"neta":99,"iaultra":151,"force":112,"eicher":126,"bharatbenz":78,"premier":67,"suzukimoto":10,"revolt":152,"luxgen":147,"gogoro":61,"kymco":149,"sym":149,"saipa":114,"uzauto":114,"ceer":153,"wmotors":154,"kantanka":155,"mobius":23,"kiira":143,"neomotors":63,"wallyscar":156,"volkswagentrucks":15,"nmoto":27,"datsun":91,"raf":137,"eraz":157,"colchis":158,"khazar":14,"quantum":159,"karenjy":160,"itaoua":42,"sarao":17,"pyeonghwa":7,"micro":161,"yatri":162,"venturi":53,"arctictrucks":132,"auvetech":163,"tomos":149,"united":62,"thairung":78,"autocars":153,"nasr":19,"umm":101,"namco":164,"ika":165,"venirauto":62,"delorean":166,"sincars":35,"think":65,"holland":104,"snvi":134}};
-const coin=(id,px)=>{const i=COIN.n[id];return i==null?'':`<i class="cn" style="width:${px}px;height:${px}px;background-size:${COIN.W*100}% ${COIN.H*100}%;background-position:${i%COIN.W/(COIN.W-1)*100}% ${(i/COIN.W|0)/(COIN.H-1)*100}%"></i>`;};
+/* The colours each maker is known by. Name and a close screen colour, not an official code */
+const HOUSE={};`toyota Red EB0A1E|lexus Black 1A1A1A,Silver B8BCC2|honda Red CC0000|acura Black 1A1A1A|nissan Red C3002F|infiniti Black 1A1A1A|mazda Black 1A1A1A,Soul Red 9B1B2E|subaru Blue 1B3F94|mitsubishi Red E60012|suzuki Red DE0039,Blue 00368F|isuzu Red C8102E|yamaha Red E60012|kawasaki Green 66CC33|vw Dark blue 001E50|audi Black 1A1A1A,Red BB0A30|porsche Red B12B28,Gold D5A95B,Black 1A1A1A|skoda Green 0E8C3A|seat Red C8102E|bentley Green 003220|bmw Blue 1C69D4,White F2F2F2|mini Black 1A1A1A,White F2F2F2|rolls Purple 4B2E57,Silver B8BCC2|mercedes Silver B8BCC2,Black 1A1A1A|opel Yellow F7FF14,Black 1A1A1A|man Red E40045|ford Blue 00337F,White F2F2F2|chevrolet Gold D1A64A|gmc Red CC0033|cadillac Black 1A1A1A,Red B31B34,Gold C9A24D|buick Red B3282D,Blue 1F3F77,Silver B8BCC2|jeep Olive 5A6236|ram Black 1A1A1A,Red B5121B|dodge Red D50000|tesla Red E31937|rivian Yellow FFAC00|harley Orange FF6600,Black 1A1A1A|fiat Red A71930|alfa Red 981E32,Green 1F7A4D|maserati Blue 0C2340|ferrari Red DA0000,Yellow FFF200|lamborghini Gold DDB320,Black 1A1A1A|ducati Red CC0000|piaggio Blue 1D4289|peugeot Black 1A1A1A,White F2F2F2|citroen Red DA291C|renault Yellow EFDF00,Black 1A1A1A|dacia Khaki 646B52|alpine Blue 005EB8|bugatti Red BE0030,Blue 0A4DA2|landrover Green 005A2B|jaguar Black 1A1A1A|mclaren Orange FF8000|aston Green 00665E|lotus Yellow FFF200,Green 00573D|volvo Blue 14376C|volvotrucks Blue 14376C|scania Blue 041E42,Red D6001C|ktm Orange FF6600|hyundai Dark blue 002C5F|kia Black 1A1A1A,Red BB162B|genesis Copper B87954,Black 1A1A1A|byd Red D70C19|geely Blue 1455A4,Black 1A1A1A|chery Red C8102E|changan Blue 1B4B9B|gwm Red D6001C|mg Red A6192E|wuling Red E60012|nio Teal 00BEBE|xpeng Green 2FA84F|xiaomi Orange FF6900|hongqi Red C8102E,Gold C9A24D|tata Blue 1C4C96|mahindra Red E31837|bajaj Blue 0B5FA5|hero Red E2231A,Black 1A1A1A|tvs Blue 1B3281,Red E31E24|royalenfield Red B3202C,Gold C9A24D|ather Green 3DDC62|ashok Blue 0054A6|kamaz Blue 0B4DA2|lada Orange F05A22|perodua Green 00853F,Red D7182A|proton Blue 003A70|vinfast Blue 1464F4|togg Blue 00A6CE|holden Red D8232A|alpina Blue 005CAA,Green 007A53|bmwmoto Blue 1C69D4,White F2F2F2|fuso Red E60012|morgan Green 1F4D36|caterham Green 005030,Yellow FFD100|ineos Red C8102E|triumph Blue 0A2A5E|lancia Blue 0A3A82|abarth Red D0021B,Yellow FFD500|iveco Blue 1554FF|aprilia Red D0021B,Black 1A1A1A|motoguzzi Red B3202C|mvagusta Red C8102E,Silver B8BCC2|ligier Blue 0055A4|renaulttrucks Red E1140A|daf Blue 005BAA|spyker Orange F36F21|saab Blue 0A3F7F,Red C8102E|husqvarna Blue 273A60,Yellow FFDA00|tatra Red C8102E|jawa Red B3202C|solaris Green 78BE20|gaz Blue 0B3F8A|maz Red D7182A|belaz Yellow FFC600|chrysler Blue 1B365D,Gold C9A24D|polaris Blue 004E97|mack Gold C9A24D,Black 1A1A1A|peterbilt Red C8102E|kenworth Red B31B34|international Orange F26A21|indianmoto Red 8C1D2B,Gold C9A24D|scout Orange E4572E|shelby Blue 0A2F7A,White F2F2F2|pontiac Red C8102E|hummer Yellow FFC72C|brp Yellow FFD100,Black 1A1A1A|bluebird Yellow FFB81C,Blue 1F5FA8|datsun Blue 0067B1,Red D7182A|daewoo Blue 003DA5|yadea Orange FF6A13|niu Red E2231A|cfmoto Blue 009CDE|gogoro Blue 0A9BE0|ola Black 1A1A1A,White F2F2F2|force Red D7182A|eicher Blue 0A4DA2|suzukimoto Red DE0039,Blue 00368F|nmoto Black 1A1A1A,Silver B8BCC2|smart Yellow F6D500,Black 1A1A1A|aurus Teal 006E6D|volkswagentrucks Dark blue 001E50|fordotosan Blue 00337F,White F2F2F2|delorean Silver B8BCC2|pagani Blue 0A2F6B,Silver B8BCC2|livewire Orange F26A21|freightliner Red C8102E|westernstar Blue 0A3F7F`.split('|').forEach(l=>{const i=l.indexOf(' ');HOUSE[l.slice(0,i)]=l.slice(i+1).split(',').map(q=>[q.slice(0,-7),'#'+q.slice(-6)]);});
